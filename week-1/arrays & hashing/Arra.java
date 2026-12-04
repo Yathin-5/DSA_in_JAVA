@@ -33,9 +33,14 @@ public class Arra {
                 if(target==box1+box2)
                 {
                     System.out.println("the given number "+target+"="+box1+"+"+box2+" is possible ");
+                    System.out.println("["+i+","+j+"]");
                 }
             }
         }
 
     }
 }
+
+
+
+
